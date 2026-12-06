@@ -1,61 +1,55 @@
-# Business Analytics Projects
+# Business Analytics – Weekly Assignments
 
-A collection of Business Analytics coursework and Power BI projects, including interactive `.pbix` reports and exported PDF versions.
+A collection of Business Analytics coursework completed using **Microsoft Power BI**. This repository contains Power BI `.pbix` files and corresponding PDF reports for Weekly Assignments 01–06.
 
-This repository is organised so dashboard projects and practical assignments can be found separately.
+> **Important:** The file originally named `Sales Analysis.pbix` belongs to **Weekly Assignment 06** and is stored in the Assignment 06 folder.
 
 ---
 
-## Repository Contents
+## Assignment Overview
 
-### Power BI Dashboards
-
-| Project | Power BI file | PDF report |
+| Assignment | Power BI file | PDF report |
 |---|---|---|
-| Adventure Works Sales Analytics | `dashboards/adventure-works/Adventure_Works_Sales_Analytics_Dashboard.pbix` | `dashboards/adventure-works/Adventure_Works_Analytics_Dashboard_Report.pdf` |
-| Retail Business Performance Analysis | `dashboards/retail-business-performance/Retail_Business_Performance_Analysis_Dashboard.pbix` | `dashboards/retail-business-performance/Retail_Business_Performance_Analysis_Dashboard_Report.pdf` |
-| Superstore Sales Performance Analysis | `dashboards/superstore-sales/Superstore_Sales_Performance_Analysis_Dashboard.pbix` | `dashboards/superstore-sales/Superstore_Sales_Performance_Analysis_Dashboard_Report.pdf` |
+| 01 | `Assignment_01.pbix` | `Assignment_01_Report.pdf` |
+| 02 | `Assignment_02.pbix` | `Assignment_02_Report.pdf` |
+| 03 | `Assignment_03.pbix` | `Assignment_03_Report.pdf` |
+| 04 | `Assignment_04.pbix` | `Assignment_04_Report.pdf` |
+| 05 | `Assignment_05.pbix` | `Assignment_05_Report.pdf` |
+| 06 – Sales Analysis | `Assignment_06_Sales_Analysis.pbix` | `Assignment_06_Report.pdf` |
 
-### Coursework and Practical Experiments
-
-| Work | Included files |
-|---|---|
-| Assignment 04 | Power BI file and PDF instructions/report |
-| Experiment 05 | Customer Analysis Power BI file and Business Analytics PDF |
-| Experiment 06 | Sorting and Filtering PDF |
+Each assignment has its own folder so the Power BI file and its report stay together.
 
 ---
 
-## Folder Structure
+## Repository Structure
 
 ```text
-BUSINESS-ANALYTICS-PROJECT/
-│
-├── dashboards/
-│   ├── adventure-works/
-│   │   ├── Adventure_Works_Sales_Analytics_Dashboard.pbix
-│   │   └── Adventure_Works_Analytics_Dashboard_Report.pdf
-│   │
-│   ├── retail-business-performance/
-│   │   ├── Retail_Business_Performance_Analysis_Dashboard.pbix
-│   │   └── Retail_Business_Performance_Analysis_Dashboard_Report.pdf
-│   │
-│   └── superstore-sales/
-│       ├── Superstore_Sales_Performance_Analysis_Dashboard.pbix
-│       └── Superstore_Sales_Performance_Analysis_Dashboard_Report.pdf
+BUSINESS-ANALYTICS/
 │
 ├── assignments/
+│   ├── assignment-01/
+│   │   ├── Assignment_01.pbix
+│   │   └── Assignment_01_Report.pdf
+│   │
+│   ├── assignment-02/
+│   │   ├── Assignment_02.pbix
+│   │   └── Assignment_02_Report.pdf
+│   │
+│   ├── assignment-03/
+│   │   ├── Assignment_03.pbix
+│   │   └── Assignment_03_Report.pdf
+│   │
 │   ├── assignment-04/
 │   │   ├── Assignment_04.pbix
-│   │   └── Assignment_04_Power_BI_Report.pdf
+│   │   └── Assignment_04_Report.pdf
 │   │
-│   ├── experiment-05/
-│   │   ├── Customer_Analysis_Experiment_05.pbix
-│   │   └── Experiment_05_Business_Analytics_Report.pdf
+│   ├── assignment-05/
+│   │   ├── Assignment_05.pbix
+│   │   └── Assignment_05_Report.pdf
 │   │
-│   └── experiment-06/
-│       ├── README.md
-│       └── Sorting_and_Filtering_Experiment_06.pdf
+│   └── assignment-06/
+│       ├── Assignment_06_Sales_Analysis.pbix
+│       └── Assignment_06_Report.pdf
 │
 └── README.md
 ```
@@ -64,27 +58,27 @@ BUSINESS-ANALYTICS-PROJECT/
 
 ## How to Use the Files
 
-### Open a Power BI project
+### Open a Power BI assignment
 
 1. Install **Microsoft Power BI Desktop**.
-2. Open the required `.pbix` file from the relevant folder.
-3. Use the report tabs and filters to explore the dashboard.
-4. Refresh data only when the required source files and connections are available.
+2. Open the required `.pbix` file from its assignment folder.
+3. Explore the report pages, visuals, slicers, and filters.
+4. Refresh the data only when the required data sources and connections are available.
 
-### View a PDF
+### View an assignment report
 
-Open the PDF report directly in your browser or any PDF reader. PDF files provide a static view of the report or assignment document.
+Open the matching PDF in your browser or PDF reader. The PDF provides a static report/document, while the `.pbix` file is the editable Power BI project.
 
-> **Note:** The repository stores the Power BI project files and PDF documents listed above. If a dashboard depends on an external dataset or local data connection, that source may need to be configured separately.
+> **Note:** If a report uses a local or external dataset, that source may need to be configured separately before refreshing the Power BI file.
 
 ---
 
-## Tools
+## Tools Used
 
-- **Microsoft Power BI Desktop** — report creation and interactive dashboards
-- **Power Query** — data import and transformation within Power BI
-- **DAX** — measures and calculations where used in the reports
-- **PDF** — exported reports and assignment documents
+- **Microsoft Power BI Desktop** – dashboard creation and interactive reporting
+- **Power Query** – data import and transformation
+- **DAX** – measures and calculations, where used
+- **PDF** – assignment reports and documentation
 
 ---
 
@@ -99,4 +93,4 @@ BCA – Artificial Intelligence & Machine Learning
 
 ---
 
-*Business Analytics coursework and dashboard portfolio.*
+*Business Analytics weekly coursework and Power BI assignments.*
